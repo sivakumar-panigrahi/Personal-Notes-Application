@@ -1,0 +1,20 @@
+{% extends "first.html" %}
+
+{% block title %}Signup{% endblock %}
+
+
+
+{% block content %}
+<h2 style="color: #8a2be2; margin-bottom: 20px;">Create Account</h2>
+
+<form action="/signup" method="post">
+    <input type="text" name="username" placeholder="Choose Username" required><br>
+    <input type="password" name="password" placeholder="Choose Password" required><br>
+        <input type="text" name="profile_name" placeholder="profile name" required><br>
+    <input type="submit" value="Register">
+</form>
+
+{% if info %}
+<p class="error">{{info}}</p>
+{% endif %}
+{% endblock %}
